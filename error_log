@@ -1,0 +1,1 @@
+[28-Jun-2026 17:54:41 Asia/Kolkata] PHP Fatal error:  Cannot use Illuminate\Support\Facades\Mail as Mail because the name is already in use in /home/carryxv/public_html/shrimehandipurbalajisawamanibooking.com/routes/web.php on line 14
